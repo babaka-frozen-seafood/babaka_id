@@ -75,23 +75,6 @@ header {
     justify-content: space-between;
     gap: 24px;
 }
-.nav-menu {
-  display: none;
-  flex-direction: column;
-  background: #fff5e6;
-  padding: 15px;
-}
-
-.nav-menu.active {
-  display: flex;
-}
-
-.menu-toggle {
-  cursor: pointer;
-  border: none;
-  position: relative;
-  z-index: 999;
-}
 
 .brand {
     display: flex;
@@ -595,7 +578,24 @@ footer strong {
     .navlinks.show {
         display: flex;
     }
+	
+	.nav-menu {
+		display: none;
+		flex-direction: column;
+		background: #fff5e6;
+		padding: 15px;
+	}
 
+	.nav-menu.active {
+		display: flex;
+	}
+
+	.menu-toggle {
+	cursor: pointer;
+	border: none;
+	position: relative;
+	z-index: 999;
+	}
     .hero {
         padding: 20px 0 55px;
     }
